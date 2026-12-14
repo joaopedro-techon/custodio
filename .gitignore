@@ -1,0 +1,12 @@
+# Repos clonados, memória e relatórios: dados sensíveis, ficam fora do git deste projeto
+workspace/
+evals/.tmp/
+
+# Configurações pessoais
+.claude/settings.local.json
+.devin/mcp_config.local.json
+.devin/config.local.json
+AGENTS.local.md
+CLAUDE.local.md
+.env
+.env.*

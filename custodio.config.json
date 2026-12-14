@@ -1,0 +1,45 @@
+{
+  "$comentario": "Configuração única do Custódio. Edite só este arquivo; scripts e skills leem daqui.",
+  "workspace": "./workspace",
+  "branchAlvo": "develop",
+  "github": {
+    "fontes": [
+      "https://github.com/joaopedro-techon/consultas*"
+    ],
+    "incluirArquivados": false,
+    "limitePorOwner": 2000,
+    "paralelismo": 4
+  },
+  "nomenclatura": {
+    "regex": "^itau-(?<sigla>[a-z0-9]+)-(?<tipo>app|infra|dep)-(?<nome>.+)$",
+    "pastaSemPadrao": "_sem-padrao"
+  },
+  "aws": {
+    "perfis": [
+      {
+        "nome": "custodio-auditoria",
+        "regioes": [
+          "sa-east-1",
+          "us-east-1"
+        ]
+      }
+    ],
+    "portasCriticas": [
+      22,
+      3389,
+      3306,
+      5432,
+      1433,
+      1521,
+      6379,
+      9092,
+      9200,
+      27017,
+      11211
+    ]
+  },
+  "correcao": {
+    "prefixoBranch": "feature/security-custodia",
+    "permitirPush": false
+  }
+}

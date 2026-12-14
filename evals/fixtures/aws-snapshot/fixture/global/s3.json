@@ -1,0 +1,7 @@
+[
+  { "nome": "sg2-comprovantes", "politica": { "Statement": [{ "Effect": "Allow", "Principal": "*", "Action": "s3:GetObject", "Resource": "arn:aws:s3:::sg2-comprovantes/*" }] },
+    "bloqueioPublico": null, "criptografia": null, "tags": [{ "Key": "sigla", "Value": "SG2" }] },
+  { "nome": "sf-dados", "politica": null,
+    "bloqueioPublico": { "BlockPublicAcls": true, "BlockPublicPolicy": true, "IgnorePublicAcls": true, "RestrictPublicBuckets": true },
+    "criptografia": { "Rules": [{ "ApplyServerSideEncryptionByDefault": { "SSEAlgorithm": "aws:kms" } }] }, "tags": [] }
+]

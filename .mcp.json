@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "aws-api": {
+      "command": "uvx",
+      "args": ["--from", "awslabs.aws-api-mcp-server@latest", "awslabs.aws-api-mcp-server.exe"],
+      "env": {
+        "AWS_API_MCP_PROFILE_NAME": "custodio-auditoria",
+        "AWS_REGION": "sa-east-1",
+        "READ_OPERATIONS_ONLY": "true",
+        "AWS_API_MCP_TELEMETRY": "false"
+      }
+    }
+  }
+}

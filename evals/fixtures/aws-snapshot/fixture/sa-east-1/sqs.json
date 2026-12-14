@@ -1,0 +1,2 @@
+[ { "url": "https://sqs.sa-east-1.amazonaws.com/111122223333/sg2-devolucao-in", "QueueArn": "arn:aws:sqs:sa-east-1:111122223333:sg2-devolucao-in",
+    "Policy": "{\"Statement\":[{\"Effect\":\"Allow\",\"Principal\":\"*\",\"Action\":\"sqs:SendMessage\",\"Resource\":\"*\"}]}" } ]

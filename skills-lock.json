@@ -1,0 +1,33 @@
+{
+  "skills": {
+    "aws-architecture-diagram": {
+      "commit": "166915af63c9d3eb7e966c810845cb14e599eb3b",
+      "computedHash": "2b33ebe138b25971fefcb9e69edf791486fc9d0419fc417ec781dfc8892aa63d",
+      "skillPath": "plugins/deploy-on-aws/skills/aws-architecture-diagram/SKILL.md",
+      "source": "awslabs/agent-plugins",
+      "sourceType": "github"
+    },
+    "drawio-skill": {
+      "commit": "29d31383a52a0b0093455e20690a77fb15d77bcb",
+      "computedHash": "53bc4f8ab1b9ac25ccd1a356b39c01a37888b799ed2d8c288453e9720bb2ef26",
+      "skillPath": "skills/drawio-skill/SKILL.md",
+      "source": "Agents365-ai/drawio-skill",
+      "sourceType": "github"
+    },
+    "grill-me": {
+      "commit": "7dd7987c1ed67ba8703b93955830fc755546ec21",
+      "computedHash": "ab1acb9fbd9eaee03da254abb8a8de228d1e7a07475fe959da4a5eefa34ea4b9",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "grilling": {
+      "commit": "7dd7987c1ed67ba8703b93955830fc755546ec21",
+      "computedHash": "d5a97de4772ce8bd340be2870235fe94a0c97ec19cfb33f1d9459d59a9dbbd40",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

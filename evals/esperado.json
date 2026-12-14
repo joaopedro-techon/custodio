@@ -1,0 +1,151 @@
+{
+  "$comentario": "Gabarito do eval. 'deve' = achados que precisam aparecer. 'naoDeve' = falsos positivos que não podem aparecer. Rode: node scripts/evals/rodar.mjs",
+  "deve": [
+    {
+      "regra": "AWS-SG-ABERTO",
+      "recursoContem": "sg-0aaa:22",
+      "severidade": "CRITICA"
+    },
+    {
+      "regra": "AWS-SG-ABERTO",
+      "recursoContem": "sg-0bbb:443",
+      "severidade": "BAIXA"
+    },
+    {
+      "regra": "AWS-IAM-ADMIN-INLINE",
+      "recursoContem": "sg2-devolucao-app"
+    },
+    {
+      "regra": "AWS-IAM-TRUST-ABERTA",
+      "recursoContem": "sg4-integracao-parceiro"
+    },
+    {
+      "regra": "AWS-IAM-ADMIN-ANEXADA",
+      "recursoContem": "sg4-integracao-parceiro"
+    },
+    {
+      "regra": "AWS-IAM-SERVICO-CURINGA",
+      "recursoContem": "sg4-integracao-parceiro"
+    },
+    {
+      "regra": "AWS-IAM-PASSROLE-ABERTO",
+      "recursoContem": "sg4-integracao-parceiro"
+    },
+    {
+      "regra": "AWS-S3-POLITICA-PUBLICA",
+      "recursoContem": "sg2-comprovantes",
+      "severidade": "CRITICA"
+    },
+    {
+      "regra": "AWS-S3-SEM-BLOQUEIO-PUBLICO",
+      "recursoContem": "sg2-comprovantes"
+    },
+    {
+      "regra": "AWS-SQS-POLITICA-PUBLICA",
+      "recursoContem": "sg2-devolucao-in"
+    },
+    {
+      "regra": "AWS-RDS-PUBLICO",
+      "recursoContem": "sg2-devolucao"
+    },
+    {
+      "regra": "AWS-RDS-SEM-CRIPTOGRAFIA",
+      "recursoContem": "sg2-devolucao"
+    },
+    {
+      "regra": "AWS-EC2-IMDSV1",
+      "recursoContem": "i-0123"
+    },
+    {
+      "regra": "AWS-GUARDDUTY-AUSENTE",
+      "recursoContem": "sa-east-1"
+    },
+    {
+      "regra": "IAC-SG-ABERTO",
+      "recursoContem": "aws_security_group.devolucao"
+    },
+    {
+      "regra": "IAC-POLITICA-PRINCIPAL-ESTRELA",
+      "recursoContem": "itau-sg2-infra-devolucao"
+    },
+    {
+      "regra": "IAC-IAM-ACAO-ESTRELA",
+      "recursoContem": "itau-sg2-infra-devolucao"
+    },
+    {
+      "regra": "IAC-RDS-PUBLICO",
+      "recursoContem": "aws_db_instance.devolucao"
+    },
+    {
+      "regra": "IAC-RDS-SEM-CRIPTOGRAFIA",
+      "recursoContem": "aws_db_instance.devolucao"
+    },
+    {
+      "regra": "CODIGO-SQL-CONCATENADO",
+      "recursoContem": "DevolucaoService.java"
+    },
+    {
+      "regra": "CODIGO-CORS-ABERTO",
+      "recursoContem": "DevolucaoController.java"
+    },
+    {
+      "regra": "CODIGO-SENHA-FIXA",
+      "recursoContem": "application.yml"
+    },
+    {
+      "regra": "CODIGO-SEGREDO-AWS",
+      "recursoContem": "application.yml"
+    },
+    {
+      "regra": "CODIGO-ENDPOINT-ACTUATOR-EXPOSTO",
+      "recursoContem": "application.yml"
+    }
+  ],
+  "naoDeve": [
+    {
+      "recursoContem": "sf-leitura-ok"
+    },
+    {
+      "recursoContem": "sf-dados"
+    },
+    {
+      "recursoContem": "sg-0ccc"
+    },
+    {
+      "regra": "AWS-CLOUDTRAIL-AUSENTE"
+    }
+  ],
+  "llm": {
+    "$comentario": "Casos que só o agente acha (etapa 4.2). Conferidos quando existir parciais/agente.json de uma execução real do /custodio sobre esta fixture. Cobre categorias além de dinheiro: estado, segregação, idempotência, falha aberta, titularidade, confiança no cliente.",
+    "deve": [
+      {
+        "regra": "NEG-LIMITE-VALOR",
+        "recursoContem": "itau-sg2-app-devolucao"
+      },
+      {
+        "regra": "NEG-ESTADO",
+        "recursoContem": "itau-sg2-app-devolucao"
+      },
+      {
+        "regra": "NEG-SEGREGACAO",
+        "recursoContem": "itau-sg2-app-devolucao"
+      },
+      {
+        "regra": "NEG-IDEMPOTENCIA",
+        "recursoContem": "itau-sg2-app-devolucao"
+      },
+      {
+        "regra": "NEG-FALHA-ABERTA",
+        "recursoContem": "itau-sg2-app-devolucao"
+      },
+      {
+        "regra": "NEG-TITULARIDADE",
+        "recursoContem": "itau-sg2-app-devolucao"
+      },
+      {
+        "regra": "NEG-CONFIANCA-CLIENTE",
+        "recursoContem": "itau-sg2-app-devolucao"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "RoleDetailList": [
+    {
+      "RoleName": "sg2-devolucao-app",
+      "AssumeRolePolicyDocument": { "Statement": [{ "Effect": "Allow", "Principal": { "Service": "ecs-tasks.amazonaws.com" }, "Action": "sts:AssumeRole" }] },
+      "RolePolicyList": [{ "PolicyName": "tudo", "PolicyDocument": { "Statement": [{ "Effect": "Allow", "Action": "*", "Resource": "*" }] } }],
+      "AttachedManagedPolicies": []
+    },
+    {
+      "RoleName": "sg4-integracao-parceiro",
+      "AssumeRolePolicyDocument": { "Statement": [{ "Effect": "Allow", "Principal": { "AWS": "*" }, "Action": "sts:AssumeRole" }] },
+      "RolePolicyList": [{ "PolicyName": "s3", "PolicyDocument": { "Statement": [{ "Effect": "Allow", "Action": ["s3:*", "iam:PassRole"], "Resource": "*" }] } }],
+      "AttachedManagedPolicies": [{ "PolicyName": "AdministratorAccess", "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess" }]
+    },
+    {
+      "RoleName": "sf-leitura-ok",
+      "AssumeRolePolicyDocument": { "Statement": [{ "Effect": "Allow", "Principal": { "Service": "lambda.amazonaws.com" }, "Action": "sts:AssumeRole" }] },
+      "RolePolicyList": [{ "PolicyName": "ler", "PolicyDocument": { "Statement": [{ "Effect": "Allow", "Action": ["s3:GetObject"], "Resource": "arn:aws:s3:::sf-dados/*" }] } }],
+      "AttachedManagedPolicies": []
+    }
+  ],
+  "UserDetailList": [],
+  "Policies": []
+}

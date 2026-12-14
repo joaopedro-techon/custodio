@@ -1,0 +1,13 @@
+# FIXTURE DE EVAL: valores de exemplo, propositalmente inseguros.
+spring:
+  datasource:
+    url: jdbc:postgresql://db.interno:5432/devolucao
+    username: app
+    password: SenhaFixa123
+aws:
+  accessKey: AKIAIOSFODNN7EXAMPLE
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
